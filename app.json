@@ -56,7 +56,9 @@
                         "buildToolsVersion": "35.0.0"
                     }
                 }
-            ]
+            ],
+            "expo-font",
+            "expo-asset"
         ],
         "runtimeVersion": "1.0.0",
         "updates": {

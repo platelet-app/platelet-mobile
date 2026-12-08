@@ -50,7 +50,7 @@ function render(
         preloadedState,
         store = configureStore({
             reducer: rootReducer,
-            middleware: [sagaMiddleWare],
+            middleware: () => [sagaMiddleWare],
             preloadedState: {
                 awsHubDataStoreEventsReducer: {
                     networkStatus: true,
