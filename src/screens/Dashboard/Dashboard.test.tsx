@@ -13,9 +13,12 @@ import MultipleSelectionMenu from "./components/MultipleSelectionMenu";
 import { AppState } from "react-native";
 
 jest.mock("react-native/Libraries/AppState/AppState", () => ({
-    addEventListener: jest.fn(),
-    removeEventListener: jest.fn(),
-    currentState: "active",
+    __esModule: true,
+    default: {
+        addEventListener: jest.fn(() => ({ remove: jest.fn() })),
+        removeEventListener: jest.fn(),
+        currentState: "active",
+    },
 }));
 
 const tenantId = "test-tenant";

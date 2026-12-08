@@ -51,14 +51,18 @@
                 "expo-build-properties",
                 {
                     "android": {
-                        "compileSdkVersion": 35,
-                        "targetSdkVersion": 35,
-                        "buildToolsVersion": "35.0.0"
+                        "compileSdkVersion": 36,
+                        "targetSdkVersion": 36,
+                        "buildToolsVersion": "36.0.0"
                     }
                 }
-            ]
+            ],
+            "expo-font",
+            "expo-asset"
         ],
-        "runtimeVersion": "1.0.0",
+        "runtimeVersion": {
+            "policy": "fingerprint"
+        },
         "updates": {
             "url": "https://u.expo.dev/e0ebf080-50a7-4699-9200-4784bf67be53"
         }
